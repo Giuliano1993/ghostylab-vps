@@ -2,11 +2,11 @@ version: '3'
 
 volumes:
   portainer_data:
-    external:true
+    external: true
 
 networks:
   reverse-proxy:
-    eternal:true
+    external: true
 
 services:
   portainer:
